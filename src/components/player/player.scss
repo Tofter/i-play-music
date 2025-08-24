@@ -1,0 +1,55 @@
+@use '../../scss/colors';
+
+.player {
+    position: fixed;
+    left: .5rem;
+    right: .5rem;
+    bottom: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem;
+    padding: .3rem;
+    padding-right: 1.5rem;
+    background: colors.$gradient-color;
+    border-radius: .5rem;
+    z-index: 100;
+
+    &__input {
+        display: flex;
+        justify-content: space-between;
+        text-align: center;
+        text-align: center;
+        gap: 1rem;
+        width: 100%;
+
+        input {
+            width: 100%;
+        }
+    }
+    
+
+    &__info {
+        display: flex;
+        align-items: center;
+        gap: .5rem;
+        width: 90%;
+    }
+
+    &__cover {
+        width: 3rem;
+        height: 3rem;
+        object-fit: cover;
+        border-radius: .8rem;
+    }
+
+    &__button {
+        border: none;
+        background: none;
+    }
+
+    &__play, &__pause {
+        color: white;
+    }
+}

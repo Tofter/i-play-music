@@ -1,0 +1,63 @@
+@use './_colors';
+
+.cover-img {
+    width: 100%;
+    border-radius: 7px;
+    margin-block: 1rem 2.5rem;
+}
+
+.title-container {
+    text-align: center;
+
+    &__title {
+        color: colors.$additional-color-black;
+        background: none;
+        -webkit-background-clip: none;
+        -webkit-text-fill-color: colors.$additional-color-black;
+        font-size: 1.25rem;
+        margin: 0;
+    }
+
+    &__singer {
+        font-size: .9rem;
+        color: colors.$additional-color-black;
+        font-weight: 300;
+        margin-block: .5rem 1.5rem;
+    }
+}
+
+.duration {
+
+    &__bar {
+        accent-color: colors.$primary-color-red;
+        width: 100%;
+    }
+
+    &__timer {
+        display: flex;
+        justify-content: space-between;
+    }
+}
+
+.play {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 1.5rem;
+
+    &__icon {
+
+        &--gradient {
+            fill: url(#gradient);
+        }
+
+        &--middle {
+            color: white;
+            background: colors.$gradient-color;
+            padding: 1.2rem;
+            padding-inline-start: .2rem;
+            padding-inline-end: 0;
+            border-radius: 50%;
+        }
+    }
+}

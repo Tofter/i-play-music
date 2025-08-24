@@ -1,0 +1,37 @@
+.album {
+
+    &__cover {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: -1;
+        height: 25rem;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    &__info {
+        min-height: 20rem;
+
+        &__title {
+        color: white;
+        background: none;
+        -webkit-background-clip: none;
+        -webkit-text-fill-color: white;
+        font-size: 2.25rem;
+        margin: 0;
+        margin-top: 1.5rem;
+        max-width: 25rem;
+    }
+
+    &__tracks {
+        font-size: .9rem;
+        font-weight: bold;
+        color: white;
+    }
+    }
+
+    &__songs {
+        margin-top: 2rem;
+    }
+}

@@ -1,0 +1,26 @@
+@use './colors';
+
+.login {
+width: 100%;
+    &__title {
+        font-weight: bold;
+        font-size: 2.25em;
+        margin-top: 2rem;
+    }
+
+    &__button {
+        padding-block: 1rem;
+        width: 100%;
+        font-weight: 600;
+        font-size: .82em;
+        border-radius: 50px;
+        color: colors.$additional-color-green;
+        border: colors.$additional-color-black 3px solid;
+        margin-block: 2rem;
+        text-decoration: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: .3rem;
+    }
+}
